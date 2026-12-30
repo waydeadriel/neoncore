@@ -1,0 +1,14 @@
+{
+    "KPlugin": {
+        "Authors": [{ "Name": "NeonCore" }],
+        "Category": "System Information",
+        "Description": "NeonCore HUD strip for the top panel: active window, clock plate and live meters",
+        "Icon": "utilities-system-monitor",
+        "Id": "org.neoncore.topbar",
+        "License": "GPL-2.0+",
+        "Name": "NeonCore Top Bar",
+        "Version": "1.0"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

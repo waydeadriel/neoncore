@@ -1,0 +1,14 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [{ "Name": "NeonCore" }],
+        "Category": "System Information",
+        "Description": "Full-screen HUD command deck: launcher core, clock, places, gauges, live graphs, holographic globe, radial calendar",
+        "Icon": "utilities-system-monitor",
+        "Id": "org.neoncore.deck",
+        "License": "GPL-2.0+",
+        "Name": "NeonCore Command Deck",
+        "Version": "1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

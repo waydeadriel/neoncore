@@ -1,0 +1,17 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "NeonCore"
+            }
+        ],
+        "Description": "NeonCore window frame: stepped bottom edge with a slanted two-cell tab that scales with the window",
+        "Name": "NeonCore",
+        "License": "GPL"
+    },
+    "org.kde.kdecoration3": {
+        "blur": false,
+        "kcmodule": false,
+        "recommendedBorderSize": "Normal"
+    }
+}

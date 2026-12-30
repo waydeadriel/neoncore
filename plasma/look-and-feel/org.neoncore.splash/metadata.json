@@ -1,0 +1,12 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel/Splash",
+    "KPlugin": {
+        "Authors": [{ "Name": "NeonCore" }],
+        "Category": "",
+        "Description": "HUD boot sequence: spinning neon rings, glitch title and a boot log",
+        "Id": "org.neoncore.splash",
+        "License": "GPL-2.0+",
+        "Name": "NeonCore Boot"
+    },
+    "X-Plasma-APIVersion": "2"
+}

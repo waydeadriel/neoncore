@@ -1,0 +1,15 @@
+{
+    "KPlugin": {
+        "Authors": [{ "Name": "NeonCore" }],
+        "Category": "Application Launchers",
+        "Description": "NeonCore HUD application launcher",
+        "Icon": "start-here-kde",
+        "Id": "org.neoncore.launcher",
+        "License": "GPL-2.0+",
+        "Name": "NeonCore Launcher",
+        "Version": "1.0"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-Provides": [ "org.kde.plasma.launchermenu" ]
+}

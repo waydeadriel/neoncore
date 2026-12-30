@@ -1,0 +1,14 @@
+{
+    "KPlugin": {
+        "Authors": [{ "Name": "NeonCore" }],
+        "Category": "Windows and Tasks",
+        "Description": "NeonCore HUD virtual desktop switcher",
+        "Icon": "user-desktop",
+        "Id": "org.neoncore.pager",
+        "License": "GPL-2.0+",
+        "Name": "NeonCore Pager",
+        "Version": "1.0"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

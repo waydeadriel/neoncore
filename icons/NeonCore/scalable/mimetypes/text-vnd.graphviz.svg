@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+<defs>
+  <linearGradient id="bodyGrad" x1="0" y1="0" x2="0.4" y2="1">
+    <stop offset="0" stop-color="#16213f" stop-opacity="0.96"/>
+    <stop offset="1" stop-color="#070a16" stop-opacity="0.96"/>
+  </linearGradient>
+  <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ffffff" stop-opacity="0.10"/>
+    <stop offset="0.5" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<rect x="13" y="5" width="38" height="54" fill="url(#bodyGrad)"/>
+<rect x="13" y="5" width="38" height="54" fill="url(#sheen)"/>
+<rect x="13.5" y="5.5" width="37" height="53" fill="none" stroke="#d6f6ff" stroke-opacity="0.28" stroke-width="1"/>
+<path d="M13 13 V5 H21" fill="none" stroke="#d6f6ff" stroke-width="6.24" stroke-opacity="0.16" stroke-linecap="square" stroke-linejoin="miter"/><path d="M13 13 V5 H21" fill="none" stroke="#d6f6ff" stroke-width="2.4" stroke-opacity="1" stroke-linecap="square" stroke-linejoin="miter"/>
+<path d="M51 13 V5 H43" fill="none" stroke="#d6f6ff" stroke-width="6.24" stroke-opacity="0.16" stroke-linecap="square" stroke-linejoin="miter"/><path d="M51 13 V5 H43" fill="none" stroke="#d6f6ff" stroke-width="2.4" stroke-opacity="1" stroke-linecap="square" stroke-linejoin="miter"/>
+<path d="M13 51 V59 H21" fill="none" stroke="#d6f6ff" stroke-width="6.24" stroke-opacity="0.16" stroke-linecap="square" stroke-linejoin="miter"/><path d="M13 51 V59 H21" fill="none" stroke="#d6f6ff" stroke-width="2.4" stroke-opacity="1" stroke-linecap="square" stroke-linejoin="miter"/>
+<path d="M51 51 V59 H43" fill="none" stroke="#d6f6ff" stroke-width="6.24" stroke-opacity="0.16" stroke-linecap="square" stroke-linejoin="miter"/><path d="M51 51 V59 H43" fill="none" stroke="#d6f6ff" stroke-width="2.4" stroke-opacity="1" stroke-linecap="square" stroke-linejoin="miter"/>
+<path d="M19 12 H25 M27.5 12 H30.5 M33 12 H34.5" stroke="#d6f6ff" stroke-opacity="0.45" stroke-width="1.6"/>
+<circle cx="45" cy="12" r="2.6" fill="#d6f6ff" fill-opacity="0.25"/><circle cx="45" cy="12" r="1.3" fill="#d6f6ff"/>
+<polygon points="19.0,53 23.0,53 21.6,50 17.6,50" fill="#d6f6ff" fill-opacity="1.0"/>
+<polygon points="24.6,53 28.6,53 27.200000000000003,50 23.200000000000003,50" fill="#d6f6ff" fill-opacity="1.0"/>
+<polygon points="30.2,53 34.2,53 32.8,50 28.8,50" fill="#d6f6ff" fill-opacity="1.0"/>
+<polygon points="35.8,53 39.8,53 38.4,50 34.4,50" fill="#d6f6ff" fill-opacity="0.3"/>
+<polygon points="41.4,53 45.4,53 44.0,50 40.0,50" fill="#d6f6ff" fill-opacity="0.3"/>
+<path d="M22.92 36.00 C22.61 36.00 22.32 35.92 22.06 35.77 C21.80 35.61 21.59 35.40 21.44 35.14 C21.28 34.87 21.20 34.58 21.20 34.27 L21.20 28.73 C21.20 28.42 21.28 28.14 21.44 27.88 C21.59 27.61 21.80 27.39 22.06 27.23 C22.32 27.08 22.61 27.00 22.92 27.00 L28.41 27.00 C28.72 27.00 29.00 27.08 29.27 27.23 C29.54 27.38 29.75 27.59 29.91 27.84 C30.06 28.09 30.14 28.37 30.14 28.67 L30.14 29.34 L28.48 29.34 L28.48 28.73 C28.48 28.70 28.47 28.66 28.44 28.64 C28.41 28.61 28.37 28.59 28.33 28.59 L22.98 28.59 C22.94 28.59 22.91 28.61 22.88 28.64 C22.84 28.67 22.83 28.71 22.83 28.77 L22.83 34.23 C22.83 34.28 22.84 34.31 22.88 34.34 C22.91 34.38 22.94 34.39 22.98 34.39 L28.33 34.39 C28.37 34.39 28.41 34.38 28.44 34.36 C28.47 34.33 28.48 34.29 28.48 34.25 L28.48 32.61 L26.47 32.61 L26.47 31.00 L30.14 31.00 L30.14 34.30 C30.14 34.61 30.06 34.90 29.91 35.16 C29.75 35.42 29.54 35.62 29.27 35.78 C29.00 35.93 28.72 36.00 28.41 36.00 Z M36.11 36.00 L30.94 27.00 L32.84 27.00 L36.84 34.00 L40.86 27.00 L42.77 27.00 L37.58 36.00 Z M42.50 36.00" fill="#d6f6ff" fill-opacity="0.22" stroke="#d6f6ff" stroke-opacity="0.22" stroke-width="2.4"/><path d="M22.92 36.00 C22.61 36.00 22.32 35.92 22.06 35.77 C21.80 35.61 21.59 35.40 21.44 35.14 C21.28 34.87 21.20 34.58 21.20 34.27 L21.20 28.73 C21.20 28.42 21.28 28.14 21.44 27.88 C21.59 27.61 21.80 27.39 22.06 27.23 C22.32 27.08 22.61 27.00 22.92 27.00 L28.41 27.00 C28.72 27.00 29.00 27.08 29.27 27.23 C29.54 27.38 29.75 27.59 29.91 27.84 C30.06 28.09 30.14 28.37 30.14 28.67 L30.14 29.34 L28.48 29.34 L28.48 28.73 C28.48 28.70 28.47 28.66 28.44 28.64 C28.41 28.61 28.37 28.59 28.33 28.59 L22.98 28.59 C22.94 28.59 22.91 28.61 22.88 28.64 C22.84 28.67 22.83 28.71 22.83 28.77 L22.83 34.23 C22.83 34.28 22.84 34.31 22.88 34.34 C22.91 34.38 22.94 34.39 22.98 34.39 L28.33 34.39 C28.37 34.39 28.41 34.38 28.44 34.36 C28.47 34.33 28.48 34.29 28.48 34.25 L28.48 32.61 L26.47 32.61 L26.47 31.00 L30.14 31.00 L30.14 34.30 C30.14 34.61 30.06 34.90 29.91 35.16 C29.75 35.42 29.54 35.62 29.27 35.78 C29.00 35.93 28.72 36.00 28.41 36.00 Z M36.11 36.00 L30.94 27.00 L32.84 27.00 L36.84 34.00 L40.86 27.00 L42.77 27.00 L37.58 36.00 Z M42.50 36.00" fill="#d6f6ff"/>
+</svg>

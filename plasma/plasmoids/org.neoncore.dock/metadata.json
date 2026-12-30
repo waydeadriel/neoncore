@@ -1,0 +1,14 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [{ "Name": "NeonCore" }],
+        "Category": "Windows and Tasks",
+        "Description": "NeonCore application bar: glowing app discs over a console base",
+        "Icon": "preferences-system-windows",
+        "Id": "org.neoncore.dock",
+        "License": "GPL-2.0+",
+        "Name": "NeonCore Dock",
+        "Version": "1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

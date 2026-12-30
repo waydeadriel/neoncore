@@ -1,0 +1,14 @@
+{
+    "KPackageStructure": "Plasma/Wallpaper",
+    "KPlugin": {
+        "Authors": [{ "Name": "NeonCore" }],
+        "Category": "",
+        "Description": "Cross-fading wallpaper slideshow with digital rain, scan beam and CRT scanlines",
+        "Icon": "preferences-desktop-wallpaper",
+        "Id": "org.neoncore.live",
+        "License": "GPL-2.0+",
+        "Name": "NeonCore Live",
+        "Version": "1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

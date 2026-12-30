@@ -1,0 +1,17 @@
+{
+    "KPackageStructure": "KWin/Effect",
+    "KPlugin": {
+        "Authors": [{ "Name": "NeonCore" }],
+        "Category": "Window Open/Close Animation",
+        "Description": "Opens and closes each window with a randomly picked animation: zoom, drop, rise, slide, CRT power on/off, materialize, spin. Also flashes a window briefly when it gains focus.",
+        "EnabledByDefault": false,
+        "Icon": "preferences-system-windows-effect-glide",
+        "Id": "neoncore_random",
+        "License": "GPL",
+        "Name": "NeonCore Random Open/Close"
+    },
+    "X-KDE-ConfigModule": "kcm_kwin4_genericscripted",
+    "X-KDE-Ordering": 60,
+    "X-KWin-Exclusive-Category": "toplevel-open-close-animation",
+    "X-Plasma-API": "javascript"
+}
