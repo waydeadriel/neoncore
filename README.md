@@ -1,2 +1,2 @@
 # neoncore
-Futuristic Desktop HUD for Debian based Distros
+Futuristic DE for Debian based Distros
